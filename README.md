@@ -27,3 +27,4 @@
 1. Projeyi bilgisayarınıza klonlayın:
    ```bash
    git clone [https://github.com/kullaniciadi/summify.git](https://github.com/kullaniciadi/summify.git)
+https://summify-mvwe7xlaeatx62v4emjuxq.streamlit.app/
